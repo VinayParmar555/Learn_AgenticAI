@@ -1,5 +1,6 @@
 import requests
 import json
+import os
 from qdrant_client.models import PointStruct, SparseVector
 from fastembed import TextEmbedding, SparseTextEmbedding
 from qdrant_client import QdrantClient

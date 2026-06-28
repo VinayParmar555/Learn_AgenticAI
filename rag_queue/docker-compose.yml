@@ -1,0 +1,6 @@
+services:
+  valkey:
+    image: valkey/valkey
+    container_name: q_redis
+    ports:
+      - "6379:6379"
